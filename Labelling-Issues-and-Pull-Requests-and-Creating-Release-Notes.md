@@ -21,11 +21,11 @@ If the PR doesn't have a matching issue, ensure the PR has a suitable label (e.g
 
 ## Generating Release Notes
 
-Install the changelog generator (see link above) and run the following command, where `x.y.z` is the release you are about to make:
+Install the changelog generator (see link above) and run the following command, where `v1.2.3` is the release you are about to tag:
 
 ```
 github_changelog_generator -u ThalesIgnite -p crypto11 --exclude-labels "has issue" \
-  --unreleased-only --future-release x.y.z
+  --unreleased-only --future-release v1.2.3
 ```
 
 This produces `CHANGELOG.md` in the current directory, which is then used as the release notes.
