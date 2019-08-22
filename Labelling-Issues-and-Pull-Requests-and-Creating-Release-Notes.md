@@ -16,7 +16,7 @@ If the PR doesn't have a matching issue, ensure the PR has a suitable label (e.g
 
 ## Choice of Label
 
-- _Enhancement_ is reserved for new capabilities that the ensure user can enjoy.
+- _Enhancement_ is reserved for new capabilities that the end user can enjoy.
 - _Bug_ is for everything else.
 
 ## Generating Release Notes
